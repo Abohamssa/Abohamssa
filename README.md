@@ -43,48 +43,63 @@ My career goal is to become a professional Cybersecurity Analyst and contribute 
 These skills have been developed through coursework, certifications, and authorized laboratory projects.
 
 ---
-
 ## 📂 Featured Cybersecurity Projects
 
 ### 🔍 Project 1: AI-Powered IOC Analysis
 
-Conducted a simulated investigation using Linux authentication and system logs.
+**Focus:** SOC Investigation | Threat Detection | Linux Log Analysis
 
-Key activities:
-- Analyzed suspicious authentication activity.
-- Identified candidate indicators of compromise.
-- Correlated findings across multiple log sources.
-- Applied MITRE ATT&CK mappings.
-- Preserved investigation evidence using SHA-256.
-- Documented findings in a public GitHub project.
+Conducted a simulated security investigation using Linux authentication and system logs.
+
+**Key activities:**
+- Investigated suspicious authentication activity.
+- Identified and classified candidate Indicators of Compromise (IOCs).
+- Correlated evidence across multiple log sources.
+- Mapped observed behaviors to MITRE ATT&CK.
+- Verified evidence integrity using SHA-256.
+- Documented investigation findings.
+
+🔗 [**Explore Project 1: AI-Powered IOC Analysis**](https://github.com/Abohamssa/AI-Powered-IOC-Analysis.git)
+
+---
 
 ### 🌐 Project 2: AI-Assisted Network Traffic Investigation
 
-Investigated a Hancitor training packet capture using Wireshark.
+**Focus:** Network Security | Wireshark | Traffic Investigation
 
-Key activities:
-- Examined network communication patterns.
-- Analyzed packet-level evidence.
-- Investigated potentially suspicious traffic.
+Analyzed a Hancitor training packet capture to investigate potentially suspicious network communications.
+
+**Key activities:**
+- Examined network traffic using Wireshark.
+- Investigated packet-level communication patterns.
+- Analyzed potentially suspicious network activity.
 - Combined AI-assisted interpretation with manual validation.
-- Documented findings and evidence integrity checks.
+- Documented findings and verified investigation artifacts using SHA-256.
+
+🔗 [**Explore Project 2: AI-Assisted Network Traffic Investigation**](https://github.com/Abohamssa/AI-Assisted-Network-Traffic-Investigation.git)
+
+---
 
 ### 🛡️ Project 3: 101 Health Simulated Cybersecurity Incident Investigation
 
-Developed a structured incident investigation report using evidence from previous authorized cybersecurity laboratories.
+**Focus:** Incident Response | Vulnerability Assessment | Security Reporting
 
-Key activities:
+Developed a structured incident investigation report using evidence collected during previous authorized cybersecurity laboratories.
+
+**Key activities:**
 - Reviewed Nmap and OpenVAS vulnerability findings.
 - Analyzed Linux authentication and system logs.
 - Investigated simulated cron persistence.
-- Mapped laboratory behaviors to MITRE ATT&CK.
+- Mapped observed laboratory behaviors to MITRE ATT&CK.
 - Classified candidate security indicators.
 - Produced a professional five-page incident report.
-- Verified final report integrity using SHA-256.
+- Preserved and verified evidence using SHA-256.
 
-📁 [View Project 3 on GitHub](https://github.com/Abohamssa/101-Health-Simulated-Incident-Investigation)
+🔗 [**Explore Project 3: 101 Health Simulated Incident Investigation**](https://github.com/Abohamssa/101-Health-Simulated-Incident-Investigation.git)
 
-**Note:** All projects represent authorized educational investigations and laboratory exercises, not claims of professional incident-response employment.
+---
+
+**Investigation Ethics:** All three projects were completed using authorized educational laboratories and training datasets. They demonstrate hands-on technical learning and investigation methods, not professional incident-response employment or confirmed real-world compromises.
 
 ---
 
