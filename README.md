@@ -1,16 +1,133 @@
-## Hi there 👋
+# 👋 Hi, I'm Waleed Saad Alkalla
 
-<!--
-**Abohamssa/Abohamssa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛡️ Aspiring Cybersecurity Analyst | SOC Analysis | Incident Response | Threat Detection
 
-Here are some ideas to get you started:
+Welcome to my cybersecurity portfolio!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a cybersecurity enthusiast from Egypt, building practical skills in Security Operations Center (SOC) analysis, incident response, threat detection, and digital investigations.
+
+Through professional certifications, structured learning, and hands-on cybersecurity laboratories, I have developed experience investigating security events, analyzing network traffic, identifying vulnerabilities, and documenting technical findings.
+
+My career goal is to become a professional Cybersecurity Analyst and contribute to protecting organizations against evolving cyber threats.
+
+---
+
+## 🎯 Areas of Focus
+
+- Security Operations Center (SOC) Analysis
+- Security Event Monitoring and Investigation
+- Incident Detection and Response
+- Network Traffic Analysis
+- Linux Security and Log Analysis
+- Indicators of Compromise (IOC) Investigation
+- Vulnerability Assessment
+- MITRE ATT&CK Mapping
+- Digital Evidence Preservation
+
+---
+
+## 🛠️ Technical Skills and Tools
+
+| Category | Tools and Technologies |
+|---|---|
+| Operating Systems | Linux, Kali Linux, Windows |
+| Network Analysis | Wireshark, TCP/IP, DNS |
+| Vulnerability Assessment | Nmap, OpenVAS |
+| Security Investigation | Linux Authentication Logs, System Logs |
+| Threat Analysis | IOC Investigation, MITRE ATT&CK |
+| Evidence Integrity | SHA-256 |
+| Security Monitoring | SIEM Concepts, Microsoft Sentinel |
+| Scripting and Utilities | Bash, grep, awk |
+| Documentation | Incident Reports, Technical Findings, GitHub |
+
+These skills have been developed through coursework, certifications, and authorized laboratory projects.
+
+---
+
+## 📂 Featured Cybersecurity Projects
+
+### 🔍 Project 1: AI-Powered IOC Analysis
+
+Conducted a simulated investigation using Linux authentication and system logs.
+
+Key activities:
+- Analyzed suspicious authentication activity.
+- Identified candidate indicators of compromise.
+- Correlated findings across multiple log sources.
+- Applied MITRE ATT&CK mappings.
+- Preserved investigation evidence using SHA-256.
+- Documented findings in a public GitHub project.
+
+### 🌐 Project 2: AI-Assisted Network Traffic Investigation
+
+Investigated a Hancitor training packet capture using Wireshark.
+
+Key activities:
+- Examined network communication patterns.
+- Analyzed packet-level evidence.
+- Investigated potentially suspicious traffic.
+- Combined AI-assisted interpretation with manual validation.
+- Documented findings and evidence integrity checks.
+
+### 🛡️ Project 3: 101 Health Simulated Cybersecurity Incident Investigation
+
+Developed a structured incident investigation report using evidence from previous authorized cybersecurity laboratories.
+
+Key activities:
+- Reviewed Nmap and OpenVAS vulnerability findings.
+- Analyzed Linux authentication and system logs.
+- Investigated simulated cron persistence.
+- Mapped laboratory behaviors to MITRE ATT&CK.
+- Classified candidate security indicators.
+- Produced a professional five-page incident report.
+- Verified final report integrity using SHA-256.
+
+📁 [View Project 3 on GitHub](https://github.com/Abohamssa/101-Health-Simulated-Incident-Investigation)
+
+**Note:** All projects represent authorized educational investigations and laboratory exercises, not claims of professional incident-response employment.
+
+---
+
+## 🎓 Professional Certifications and Learning
+
+My cybersecurity and IT education includes:
+
+- Google Cybersecurity Professional Certificate
+- Microsoft Cybersecurity Analyst Professional Certificate
+- IBM Ethical Hacking with Open Source Tools Professional Certificate
+- Google IT Support Professional Certificate
+- Learning Linux for LFCA Certification Specialization
+
+These programs have strengthened my knowledge of cybersecurity fundamentals, ethical hacking methodologies, vulnerability assessment, Linux administration, networking, security operations, and incident investigation.
+
+I continue to apply this knowledge through authorized hands-on laboratories and documented cybersecurity portfolio projects.
+
+---
+
+## 📚 Currently Developing
+
+I'm continuing to strengthen my knowledge of:
+
+- SOC Analyst workflows
+- SIEM investigation and alert triage
+- Incident response procedures
+- Network traffic investigation
+- Threat detection and analysis
+- Digital forensics fundamentals
+- Security automation
+
+---
+
+## 🤝 Connect With Me
+
+I'm interested in opportunities to learn, collaborate, and contribute to cybersecurity projects.
+
+📍 Egypt
+
+💻 [GitHub Portfolio](https://github.com/Abohamssa)
+
+---
+
+### 🛡️ My Mission
+
+To continuously develop practical cybersecurity skills, investigate security threats responsibly, and contribute to protecting organizations through effective detection and incident response.
